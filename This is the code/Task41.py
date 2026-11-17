@@ -1,11 +1,11 @@
-# Ask "Are We There Yet?"
-# Keep asking the same question until the user enters the word "yes".
-# This is a post-condition loop, so the condition is checked at the END of the loop.
-# When the loop ends, output "Zzzzzzzzzzzzz!"
+# Rewrite Task35.py to use a post-condition loop
 
+total = 0
 while True:
-    answer = input("Are We There Yet? ")
-    if answer.lower() == "yes":
+    num = int(input("Enter a whole number: "))
+    total = num + total
+    if total <= 100:
+        print(f"You need {100 - total} more.")
+    else:
+        print("Total is 100 or more.")
         break
-
-print("Zzzzzzzzzzzzz!")
