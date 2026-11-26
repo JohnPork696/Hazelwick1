@@ -2,10 +2,8 @@
 
 v1 = 1
 
-while v1 <= 3:
+for v1 in range (4):
     v2 = 1
-    while v2 <= 3:
+    for v2 in range (4):
         print(v2, end=" ")
-        v2 += 1
     print()
-    v1 += 1
