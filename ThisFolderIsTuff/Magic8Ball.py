@@ -14,8 +14,8 @@ a1 = [
 
 while True:
     q = input("Ask the Magic 8-Ball a question: ").strip()
-    if q == "":
-        q = input("Type an actual question. ")
+    while q == "":
+        q = input("Type an actual question. ").strip()
 
     print("Thinking", end="", flush=True)
     for _ in range(3):
